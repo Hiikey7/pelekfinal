@@ -32,12 +32,9 @@ dist-ssr
 public/storage
 *.local
 >>>>>>> e2a2cd99738bbb7dfe22bb748399b5c35b526e01
-.env
-.env.*
 !.env.example
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -46,3 +43,4 @@ public/storage
 *.njsproj
 *.sln
 *.sw?
+config.bat
