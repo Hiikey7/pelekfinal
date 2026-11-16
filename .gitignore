@@ -8,16 +8,33 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+<<<<<<< HEAD
+vendor
+dist
+dist-ssr
+public/storage
+public/hot
+database/*.sqlite
+database/*.sqlite-*
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+!storage/framework/cache/data/.gitignore
+!storage/framework/sessions/.gitignore
+!storage/framework/views/.gitignore
+!storage/logs/.gitignore
+*.local
+.phpunit.result.cache
+=======
 dist
 dist-ssr
 public/storage
 *.local
-.env
-.env.*
+>>>>>>> e2a2cd99738bbb7dfe22bb748399b5c35b526e01
 !.env.example
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -26,3 +43,4 @@ public/storage
 *.njsproj
 *.sln
 *.sw?
+config.bat
